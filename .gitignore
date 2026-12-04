@@ -1,0 +1,4 @@
+dist/
+__pycache__/
+mod/ue4ss/Mods/diradar/dlls/
+*.obj
