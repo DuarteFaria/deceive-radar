@@ -28,6 +28,7 @@ class PackageTest(unittest.TestCase):
         self.assertTrue(all(name.startswith("ue4ss/Mods/diradar/") for name in names))
         self.assertIn("ue4ss/Mods/diradar/Scripts/main.lua", names)
         self.assertIn("ue4ss/Mods/diradar/LICENSE", names)
+        self.assertIn("ue4ss/Mods/diradar/Data/config.json", names)  # Briefcase offers Settings only when it exists
         mods = folder / "server" / "ue4ss" / "Mods" / "mods.txt"
         mods.parent.mkdir(parents=True)
         mods.write_text("briefcase-observer : 1\ndiradar : 0\n")

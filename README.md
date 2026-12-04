@@ -15,7 +15,7 @@ https://github.com/DuarteFaria/deceive-radar/releases/latest/download/catalog.js
 ## Set up
 
 1. Sign in to spire-scrims, request a server at `/live/servers`, and copy its config. It starts working once an admin approves it.
-2. Paste the config into the mod's `Data/config.json`: `{"key": "dir_…", "url": "https://….convex.cloud"}`. Briefcase keeps that file across updates, and the mod picks up a new key within 30 s.
+2. In Briefcase, open the **Radar** mod's settings and fill in the server key (`dir_…`) and the backend URL (`https://….convex.cloud`) from that page. They're stored in the mod's `Data/config.json`, which Briefcase keeps across updates. The mod picks up a new key within 30 s; restart the server after changing a key that was already working.
 3. `Data/radar.log` says when the key is accepted and when a caster is watching.
 
 It sends twice a second while a caster watches, and otherwise only on a map or phase change and every 30 s while people play. Nothing is sent from an empty server.

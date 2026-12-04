@@ -1,0 +1,4 @@
+{
+  "mod.config.key": "Server key (dir_..., from spire-scrims /live/servers)",
+  "mod.config.url": "spire-scrims backend URL (https://....convex.cloud)"
+}
